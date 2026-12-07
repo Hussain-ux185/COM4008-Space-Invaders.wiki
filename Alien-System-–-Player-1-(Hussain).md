@@ -45,7 +45,7 @@ I used the number of remaining aliens to calculate their movement speed. As alie
 
 ### Alien Appearance
 
-I plan to create my own alien sprites to give each of the three alien types a unique appearance.
+I created my own alien sprites to give each of the three alien types a unique appearance.
 
 These sprites will replace the basic coloured rectangles currently used in the game. This will make the aliens more visually distinct.
 
@@ -59,9 +59,6 @@ The test results will be recorded below after testing the completed game.
 
 The Alien System was developed to meet the four features in my assigned requirement.
 
-## 4. Testing
-
-The Alien System will be tested to make sure each feature works as expected.
 
 | Test | Expected Result | Actual Result |
 |---|---|---|
