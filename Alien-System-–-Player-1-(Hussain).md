@@ -66,8 +66,8 @@ The Alien System will be tested to make sure each feature works as expected.
 | Test | Expected Result | Actual Result |
 |---|---|---|
 | Alien creation | 24 aliens appear in 3 rows of 8 | Tested |
-| Alien types | Each type has its own sprite | To be tested |
+| Alien types | Each type has its own sprite | Tested |
 | Alien movement | Aliens move left and right | Tested |
-| Edge detection | Aliens reverse direction and move down | To be tested |
-| Random shooting | Random aliens fire bullets | To be tested |
-| Increasing speed | Aliens move faster as they are destroyed | To be tested |
+| Edge detection | Aliens reverse direction and move down | Tested |
+| Random shooting | Random aliens fire bullets | Tested |
+| Increasing speed | Aliens move faster as they are destroyed | Tested |
