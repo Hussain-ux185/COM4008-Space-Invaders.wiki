@@ -45,9 +45,7 @@ I used the number of remaining aliens to calculate their movement speed. As alie
 
 ### Alien Appearance
 
-I created my own alien sprites to give each of the three alien types a unique appearance.
-
-These sprites will replace the basic coloured rectangles currently used in the game. This will make the aliens more visually distinct.
+I implemented three different alien types using custom PNG sprites. Each row of aliens uses a different image, replacing the original coloured rectangles. This makes the aliens visually distinct and improves the overall appearance of the game.
 
 ## 4. Testing
 
