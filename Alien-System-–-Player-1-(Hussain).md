@@ -48,7 +48,7 @@ I used the number of remaining aliens to calculate their movement speed. As alie
 I implemented three different alien types using custom PNG sprites that I created myself using Piskel. Each row of aliens uses a different image, replacing the original coloured rectangles. This makes the aliens visually distinct, gives the game my own personal touch and improves its overall appearance.
 
 
-<img width="1296" height="100" alt="image" src="https://github.com/user-attachments/assets/cd1987f8-f383-44d7-9f69-f2096b007b5b" />
+<img width="1296" height="700" alt="image" src="https://github.com/user-attachments/assets/cd1987f8-f383-44d7-9f69-f2096b007b5b" />
 
 
 
