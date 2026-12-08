@@ -53,10 +53,7 @@ Testing was carried out to check that the Alien System worked correctly.
 
 The following table shows the tests carried out to check that the Alien System meets its requirements.
 
-## 5. Conclusion
-
 The Alien System was developed to meet the four features in my assigned requirement.
-
 
 | Test | Expected Result | Actual Result |
 |---|---|---|
@@ -66,5 +63,7 @@ The Alien System was developed to meet the four features in my assigned requirem
 | Edge detection | Aliens reverse direction and move down | Tested (Aliens reversed direction and moved down) |
 | Random shooting | Random aliens fire bullets | Tested (Aliens successfully fired bullets) |
 | Increasing speed | Aliens move faster as they are destroyed | Tested (Aliens moved faster as their numbers decreased) |
+
+## 5. Conclusion
 
 The Alien System was successfully developed to meet the four assigned requirements. It creates three types of aliens, moves them from side to side, allows them to shoot randomly and increases their movement speed as their numbers decrease. Through this development, I gained experience using Python lists, dictionaries, nested loops, random functions and timers.
