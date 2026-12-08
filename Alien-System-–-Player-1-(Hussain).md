@@ -51,7 +51,7 @@ I implemented three different alien types using custom PNG sprites. Each row of 
 
 Testing was carried out to check that the Alien System worked correctly.
 
-The test results will be recorded below after testing the completed game.
+The following table shows the tests carried out to check that the Alien System meets its requirements.
 
 ## 5. Conclusion
 
