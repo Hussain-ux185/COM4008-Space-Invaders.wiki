@@ -60,9 +60,11 @@ The Alien System was developed to meet the four features in my assigned requirem
 
 | Test | Expected Result | Actual Result |
 |---|---|---|
-| Alien creation | 24 aliens appear in 3 rows of 8 | Tested |
-| Alien types | Each type has its own sprite | Tested |
-| Alien movement | Aliens move left and right | Tested |
-| Edge detection | Aliens reverse direction and move down | Tested |
-| Random shooting | Random aliens fire bullets | Tested |
-| Increasing speed | Aliens move faster as they are destroyed | Tested |
+| Alien creation | 24 aliens appear in 3 rows of 8 | Tested (24 aliens successfully appeared) |
+| Alien types | Each type has its own sprite | Tested (Three different alien sprites appeared) |
+| Alien movement | Aliens move left and right | Tested (Aliens moved left and right) |
+| Edge detection | Aliens reverse direction and move down | Tested (Aliens reversed direction and moved down) |
+| Random shooting | Random aliens fire bullets | Tested (Aliens successfully fired bullets) |
+| Increasing speed | Aliens move faster as they are destroyed | Tested (Aliens moved faster as their numbers decreased) |
+
+The Alien System was successfully developed to meet the four assigned requirements. It creates three types of aliens, moves them from side to side, allows them to shoot randomly and increases their movement speed as their numbers decrease. Through this development, I gained experience using Python lists, dictionaries, nested loops, random functions and timers.
