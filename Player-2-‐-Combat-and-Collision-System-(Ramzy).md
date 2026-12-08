@@ -1,14 +1,14 @@
 # Player 2 – Combat and Collision System (Ramzy)
 
-## 1. Requirement
+##** 1. Requirement**
 
 My job was the combat part of the game: the player can shoot continuously, bullets can hit things, and the player has lives.
 
-## 2. Design
+##** 2. Design**
 
 The player and every bullet is a `pygame.Rect`. I keep the bullets in two lists, `player_bullets` and `enemy_bullets`. I also use `lives`, `score` and a `game_over` variable.
 
-## 3. Development
+##** 3. Development**
 
 I built it in four small steps, one file each in my folder.
 
@@ -17,9 +17,9 @@ I built it in four small steps, one file each in my folder.
 3. **Hitting aliens:** I use `colliderect()` to check if a bullet touches an alien. If it does, the alien and bullet are removed and the score goes up by 10. I loop over a copy of the list so removing things doesn't cause problems.
 4. **Enemy bullets and lives:** enemy bullets fall down the screen. If one hits the player, they lose a life and go back to the middle, and the enemy bullets are cleared. At 0 lives the game stops and shows GAME OVER.
 
-## 4. Testing
+##** 4. Testing**
 
-**| Test **|                                        |**Expected **|                                                 |**Result |**
+|**Test |**                                         |**Expected |**                                                  |**Result |**
 
 | Left and right keys                               | Player moves, stays on screen                                 | Pass    |
 | Hold SPACE                                        | Max 5 bullets, short gap between shots                        | Pass    |
@@ -29,7 +29,7 @@ I built it in four small steps, one file each in my folder.
 
 Tested on 08/12/2026.
 
-Test 10: GAME OVER after losing all 3 lives (score 200, lives 0).
+**Test 10**: GAME OVER after losing all 3 lives (score 200, lives 0).
 <img width="800" height="600" alt="Game-over" src="https://github.com/user-attachments/assets/b3fd9903-6f40-48d3-b0a8-ae3cee9ea742" />
 
 
