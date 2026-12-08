@@ -45,7 +45,7 @@ I used the number of remaining aliens to calculate their movement speed. As alie
 
 ### Alien Appearance
 
-I implemented three different alien types using custom PNG sprites. Each row of aliens uses a different image, replacing the original coloured rectangles. This makes the aliens visually distinct and improves the overall appearance of the game.
+I implemented three different alien types using custom PNG sprites that I created myself using Piskel. Each row of aliens uses a different image, replacing the original coloured rectangles. This makes the aliens visually distinct, gives the game my own personal touch and improves its overall appearance.
 
 ## 4. Testing
 
