@@ -28,7 +28,13 @@ I built it in four small steps, one file each in my folder.
 | Lives reach 0                                     | GAME OVER shows and the game stops                            | Pass    |
 
 Tested on 08/12/2026.
+<img width="2212" height="1659" alt="Game-over" src="https://github.com/user-attachments/assets/b3fd9903-6f40-48d3-b0a8-ae3cee9ea742" />
+
 
 ## 5. Conclusion
 
 My part covers continuous shooting, collisions and lives. I worked on the `feature/combat` branch and made pull request #11.
+
+
+<img width="2212" height="1659" alt="Game-over" src="https://github.com/user-attachments/assets/21f6a265-4c16-4fb0-a7e3-62de9e52e436" />
+
