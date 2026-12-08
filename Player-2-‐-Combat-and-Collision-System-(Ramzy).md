@@ -28,6 +28,8 @@ I built it in four small steps, one file each in my folder.
 | Lives reach 0                                     | GAME OVER shows and the game stops                            | Pass    |
 
 Tested on 08/12/2026.
+
+Test 10: GAME OVER after losing all 3 lives (score 200, lives 0).
 <img width="800" height="600" alt="Game-over" src="https://github.com/user-attachments/assets/b3fd9903-6f40-48d3-b0a8-ae3cee9ea742" />
 
 
