@@ -1,4 +1,13 @@
-Player 3: Barrier System
+Player 3 - Barrier System (Oluremi)
+
+
+1. Requirement
+
+The four green barriers protect the player from invader bullets. Both invader and player bullets damage the barriers gradually when they hit them.
+
+2. Design
+
+I used a python list 
 Overview
 
 The Barrier System provides protection for the player against incoming enemy bullets. It consists of four destructible barriers made from small green rectangular blocks. Both player and enemy bullets can damage the barriers.
