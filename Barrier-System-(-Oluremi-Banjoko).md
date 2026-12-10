@@ -17,7 +17,7 @@ DAMAGE_SIZE = 15 – Size of the damaged area.
 BARRIER_Y = 480 – Vertical position of the barriers.
 
 
-Barrier Class
+**Barrier Class**
 
 The Barrier class manages barrier creation, collision detection, damage and drawing.
 
@@ -28,7 +28,7 @@ hit() – Checks whether a bullet hits a block. If it does, nearby blocks within
 draw() – Draws all remaining blocks in green.
 
 
-Barrier Setup
+**Barrier Setup**
 
 Four barriers are created inside reset_game() at the following X positions:
 
@@ -36,7 +36,7 @@ Four barriers are created inside reset_game() at the following X positions:
 
 All barriers are positioned at Y = 480.
 
-Collision Detection
+**Collision Detection**
 
 The system checks both player and enemy bullets using barrier.hit(bullet).
 
@@ -47,6 +47,6 @@ Drawing
 
 The game loops through all barriers and calls barrier.draw() to display the remaining blocks on screen.
 
-Summary
+**Summary**
 
 The Barrier System adds destructible cover to the game. It protects the player from enemy fire while allowing both types of bullets to damage it. Using a class makes the system reusable, organised and easy to maintain.
