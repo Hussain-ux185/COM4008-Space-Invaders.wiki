@@ -1,28 +1,28 @@
-Player 3 - Barrier System (Oluremi)
+### Player 3 - Barrier System (Oluremi)
 
 
-1. Requirement
-
-The four green barriers protect the player from invader bullets. Both invader and player bullets damage the barriers gradually when they hit them.
-
-2. Design
-
-I used a python list 
-Overview
+1. ## Requirement
 
 The Barrier System provides protection for the player against incoming enemy bullets. It consists of four destructible barriers made from small green rectangular blocks. Both player and enemy bullets can damage the barriers.
+
+
+2. ## Design
 
 Constants
 BLOCK_SIZE = 5 – Size of each block.
 DAMAGE_SIZE = 15 – Size of the damaged area.
 BARRIER_Y = 480 – Vertical position of the barriers.
+
 Barrier Class
 
 The Barrier class manages barrier creation, collision detection, damage and drawing.
 
 __init__() – Creates a barrier containing 6 rows and 16 columns (96 blocks).
+
 hit() – Checks whether a bullet hits a block. If it does, nearby blocks within a 15 × 15 pixel area are removed.
+
 draw() – Draws all remaining blocks in green.
+
 Barrier Setup
 
 Four barriers are created inside reset_game() at the following X positions:
