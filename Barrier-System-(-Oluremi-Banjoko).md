@@ -1,12 +1,12 @@
-### Player 3 - Barrier System (Oluremi)
+## Player 3 - Barrier System (Oluremi)
 
 
-1. ## Requirement
+1. ### Requirement
 
 The Barrier System provides protection for the player against incoming enemy bullets. It consists of four destructible barriers made from small green rectangular blocks. Both player and enemy bullets can damage the barriers.
 
 
-2. ## Design
+2. ### Design
 
 Constants
 BLOCK_SIZE = 5 – Size of each block.
