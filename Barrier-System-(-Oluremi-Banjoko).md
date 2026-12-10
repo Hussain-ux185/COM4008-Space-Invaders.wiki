@@ -43,7 +43,9 @@ The system checks both player and enemy bullets using barrier.hit(bullet).
 If a bullet hits a barrier, the affected blocks are removed.
 The bullet is also removed from its bullet list.
 If there is no collision, the barrier remains unchanged.
-Drawing
+
+
+**Drawing**
 
 The game loops through all barriers and calls barrier.draw() to display the remaining blocks on screen.
 
