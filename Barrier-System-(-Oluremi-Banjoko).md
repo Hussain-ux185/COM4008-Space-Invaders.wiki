@@ -27,6 +27,7 @@ hit() – Checks whether a bullet hits a block. If it does, nearby blocks within
 
 draw() – Draws all remaining blocks in green.
 
+
 Barrier Setup
 
 Four barriers are created inside reset_game() at the following X positions:
