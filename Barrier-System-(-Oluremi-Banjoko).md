@@ -8,7 +8,8 @@ The Barrier System provides protection for the player against incoming enemy bul
 
 2. ### Design
 
-Constants
+I used the Constants
+
 BLOCK_SIZE = 5 – Size of each block.
 DAMAGE_SIZE = 15 – Size of the damaged area.
 BARRIER_Y = 480 – Vertical position of the barriers.
