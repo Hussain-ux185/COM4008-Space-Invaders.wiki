@@ -59,7 +59,7 @@ Expected Result: Four green barriers appear evenly spaced at the bottom, each ma
 
 Test Result:     Four green barriers successfully appeared at the correct positions. 
 
-Pass/Fail        Pass
+Pass/Fail:       Pass
 
 
 **Player bullet collision**
@@ -68,7 +68,7 @@ Expected Result:   Blocks are removed where a player bullet hits, and the bullet
 
 Test Result:       Blocks were removed at the impact point, and the player bullet was deleted.
 
-Pass/Fail          Pass
+Pass/Fail:         Pass
 
 
 **Alien bullet collision**
@@ -77,7 +77,7 @@ Expected Result:     Blocks are removed when an alien bullet hits, and the bulle
 
 Test Result:         Blocks were removed at the impact point, and the alien bullet was deleted.
 
-Pass/Fail            Pass
+Pass/Fail:           Pass
 
 
 **Area damage**
@@ -86,7 +86,7 @@ Expected Result:       A 15 x 15-pixel area of blocks is removed around the hit.
 
 Test Result:           A small chunk of blocks was removed around each impact.
 
-Pass/Fail              Pass
+Pass/Fail:             Pass
 
 
 **Barrier erosion**
@@ -95,7 +95,7 @@ Expected Result:       The barriers deteriorate leaving gaps for bullets to pass
 
 Test Result:           Barriers eroded over repeated hits and bullets passed through the gaps.
 
-Pass/Fail              Pass
+Pass/Fail:             Pass
 
 
 
