@@ -114,6 +114,6 @@ Pass/Fail:             Pass
 
 
 
-**Summary**
+### 4. Conclusion
 
 The Barrier System adds destructible cover to the game. It protects the player from enemy fire while allowing both types of bullets to damage it. Using a class makes the system reusable, organised and easy to maintain.
