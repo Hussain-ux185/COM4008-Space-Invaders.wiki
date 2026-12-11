@@ -8,7 +8,7 @@ The Barrier System provides protection for the player against incoming enemy bul
 
 ### 2. Design
 
-I used the Constants
+Constants
 
 BLOCK_SIZE = 5 – Size of each block.
 
