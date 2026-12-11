@@ -49,6 +49,56 @@ If there is no collision, the barrier remains unchanged.
 
 The game loops through all barriers and calls barrier.draw() to display the remaining blocks on screen.
 
+
+***Unit Testing***
+
+
+Barrier creation
+
+Expected Result: Four green barriers appear evenly spaced at the bottom, each made of a 6 x 16 grid of blocks.
+
+Test Result:     Four green barriers successfully appeared at the correct positions. 
+
+Pass/Fail        Pass
+
+
+Player bullet collision
+
+Expected Result:   Blocks are removed where a player bullet hits, and the bullet disappears.
+
+Test Result:       Blocks were removed at the impact point, and the player bullet was deleted.
+
+Pass/Fail          Pass
+
+
+Alien bullet collision
+
+Expected Result:     Blocks are removed when an alien bullet hits, and the bullet disappears.
+
+Test Result:         Blocks were removed at the impact point, and the alien bullet was deleted.
+
+Pass/Fail            Pass
+
+
+Area damage
+
+Expected Result:       A 15 x 15-pixel area of blocks is removed around the hit.
+
+Test Result:           A small chunk of blocks was removed around each impact.
+
+Pass/Fail              Pass
+
+
+Barrier erosion
+
+Expected Result:       The barriers deteriorate leaving gaps for bullets to pass through when hit.
+
+Test Result:           Barriers eroded over repeated hits and bullets passed through the gaps.
+
+Pass/Fail              Pass
+
+
+
 **Summary**
 
 The Barrier System adds destructible cover to the game. It protects the player from enemy fire while allowing both types of bullets to damage it. Using a class makes the system reusable, organised and easy to maintain.
