@@ -17,6 +17,8 @@ DAMAGE_SIZE = 15 – Size of the damaged area.
 BARRIER_Y = 480 – Vertical position of the barriers.
 
 
+
+
 **Barrier Class**
 
 The Barrier class manages barrier creation, collision detection, damage and drawing.
@@ -28,6 +30,8 @@ hit() – Checks whether a bullet hits a block. If it does, nearby blocks within
 draw() – Draws all remaining blocks in green.
 
 
+
+
 **Barrier Setup**
 
 Four barriers are created inside reset_game() at the following X positions:
@@ -35,6 +39,9 @@ Four barriers are created inside reset_game() at the following X positions:
 96, 272, 448, 624
 
 All barriers are positioned at Y = 480.
+
+
+
 
 **Collision Detection**
 
@@ -45,9 +52,13 @@ The bullet is also removed from its bullet list.
 If there is no collision, the barrier remains unchanged.
 
 
+
 **Drawing**
 
 The game loops through all barriers and calls barrier.draw() to display the remaining blocks on screen.
+
+
+
 
 
 ### 3. Unit Testing
@@ -62,6 +73,7 @@ Test Result:     Four green barriers successfully appeared at the correct positi
 Pass/Fail:       Pass
 
 
+
 **Player bullet collision**
 
 Expected Result:   Blocks are removed where a player bullet hits, and the bullet disappears.
@@ -69,6 +81,7 @@ Expected Result:   Blocks are removed where a player bullet hits, and the bullet
 Test Result:       Blocks were removed at the impact point, and the player bullet was deleted.
 
 Pass/Fail:         Pass
+
 
 
 **Alien bullet collision**
@@ -80,6 +93,7 @@ Test Result:         Blocks were removed at the impact point, and the alien bull
 Pass/Fail:           Pass
 
 
+
 **Area damage**
 
 Expected Result:       A 15 x 15-pixel area of blocks is removed around the hit.
@@ -87,6 +101,7 @@ Expected Result:       A 15 x 15-pixel area of blocks is removed around the hit.
 Test Result:           A small chunk of blocks was removed around each impact.
 
 Pass/Fail:             Pass
+
 
 
 **Barrier erosion**
