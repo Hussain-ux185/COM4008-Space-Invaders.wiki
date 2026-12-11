@@ -50,10 +50,10 @@ If there is no collision, the barrier remains unchanged.
 The game loops through all barriers and calls barrier.draw() to display the remaining blocks on screen.
 
 
-***Unit Testing***
+### 3. Unit Testing
 
 
-Barrier creation
+**Barrier creation**
 
 Expected Result: Four green barriers appear evenly spaced at the bottom, each made of a 6 x 16 grid of blocks.
 
@@ -62,7 +62,7 @@ Test Result:     Four green barriers successfully appeared at the correct positi
 Pass/Fail        Pass
 
 
-Player bullet collision
+**Player bullet collision**
 
 Expected Result:   Blocks are removed where a player bullet hits, and the bullet disappears.
 
@@ -71,7 +71,7 @@ Test Result:       Blocks were removed at the impact point, and the player bulle
 Pass/Fail          Pass
 
 
-Alien bullet collision
+**Alien bullet collision**
 
 Expected Result:     Blocks are removed when an alien bullet hits, and the bullet disappears.
 
@@ -80,7 +80,7 @@ Test Result:         Blocks were removed at the impact point, and the alien bull
 Pass/Fail            Pass
 
 
-Area damage
+**Area damage**
 
 Expected Result:       A 15 x 15-pixel area of blocks is removed around the hit.
 
@@ -89,7 +89,7 @@ Test Result:           A small chunk of blocks was removed around each impact.
 Pass/Fail              Pass
 
 
-Barrier erosion
+**Barrier erosion**
 
 Expected Result:       The barriers deteriorate leaving gaps for bullets to pass through when hit.
 
