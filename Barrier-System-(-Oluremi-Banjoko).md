@@ -19,11 +19,11 @@ The barriers sit above the player and absorb bullets. Four are spaced evenly acr
 
 ### 3. Development
 
-I built it in four small steps.
+The following steps were implemented.
 
 * Blocks: nested loops make a 16x6 grid of 5x5 blocks.
 * Collision: collidelist() finds which block a bullet touches, and returns -1 if it misses.
-* Damage: a 15x15 area is centred on the hit block, and colliderect() removes every block inside it, taking a chunk out of the barrier.
+* Damage: a 15x15 area is centered on the hit block, and colliderect() removes every block inside it, taking a chunk out of the barrier.
 * Bullets and reset: the same hit() works for player and enemy bullets, and the bullet is removed when it hits. Barriers are rebuilt in reset_game().
 
 
