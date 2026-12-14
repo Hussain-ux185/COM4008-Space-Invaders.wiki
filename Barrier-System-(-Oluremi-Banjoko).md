@@ -8,60 +8,28 @@ The Barrier System provides protection for the player against incoming enemy bul
 
 ### 2. Design
 
-Constants
+The barriers sit above the player and absorb bullets. Four are spaced evenly across the screen (x = 96, 272, 448, 624 at y = 480). A Barrier class has three methods: _init_ builds the blocks, hit() checks a bullet and removes damaged blocks, and draw() draws the remaining blocks in green.
 
-BLOCK_SIZE = 5 – Size of each block.
-
-DAMAGE_SIZE = 15 – Size of the damaged area.
-
-BARRIER_Y = 480 – Vertical position of the barriers.
+* _init_: builds the blocks from the shape.
+* hit(): checks a bullet and removes the damaged blocks.
+* draw(): draws the remaining blocks in green.
 
 
 
 
-**Barrier Class**
+### 3. Development
 
-The Barrier class manages barrier creation, collision detection, damage and drawing.
+I built it in four small steps.
 
-__init__() – Creates a barrier containing 6 rows and 16 columns (96 blocks).
-
-hit() – Checks whether a bullet hits a block. If it does, nearby blocks within a 15 × 15 pixel area are removed.
-
-draw() – Draws all remaining blocks in green.
-
-
-
-
-**Barrier Setup**
-
-Four barriers are created inside reset_game() at the following X positions:
-
-96, 272, 448, 624
-
-All barriers are positioned at Y = 480.
+. Blocks: nested loops make a 16x6 grid of 5x5 blocks.
+. Collision: collidelist() finds which block a bullet touches, and returns -1 if it misses.
+. Damage: a 15x15 area is centred on the hit block, and colliderect() removes every block inside it, taking a chunk out of the barrier.
+. Bullets and reset: the same hit() works for player and enemy bullets, and the bullet is removed when it hits. Barriers are rebuilt in reset_game().
 
 
 
 
-**Collision Detection**
-
-The system checks both player and enemy bullets using barrier.hit(bullet).
-
-If a bullet hits a barrier, the affected blocks are removed.
-The bullet is also removed from its bullet list.
-If there is no collision, the barrier remains unchanged.
-
-
-
-**Drawing**
-
-The game loops through all barriers and calls barrier.draw() to display the remaining blocks on screen.
-
-
-
-
-
-### 3. Unit Testing
+### 4. Unit Testing
 
 
 **Barrier creation**
@@ -114,6 +82,6 @@ Pass/Fail:             Pass
 
 
 
-### 4. Conclusion
+### 5. Conclusion
 
 The Barrier System adds destructible cover to the game. It protects the player from enemy fire while allowing both types of bullets to damage it. Using a class makes the system reusable, organised and easy to maintain.
